@@ -1,0 +1,1110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MWC Brain Power Patch — Unlock Mental Peak Performance</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,700;1,400&display=swap');
+
+  :root {
+    --yellow: #F5C800;
+    --teal: #00B8A2;
+    --coral: #E05A6A;
+    --dark: #0D1B1E;
+    --mid: #1C3035;
+    --light: #F0F7F6;
+    --white: #FFFFFF;
+    --text: #1a2e32;
+  }
+
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+  body {
+    font-family: 'Inter', sans-serif;
+    background: var(--white);
+    color: var(--text);
+    line-height: 1.6;
+    overflow-x: hidden;
+  }
+
+  /* ── SOCIAL PROOF OPENER ── */
+  .social-opener {
+    background: var(--dark);
+    padding: 10px 5%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    border-bottom: 2px solid var(--yellow);
+  }
+  .social-opener span {
+    color: rgba(255,255,255,0.85);
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 0.3px;
+  }
+  .social-opener .stars { color: var(--yellow); font-size: 14px; }
+  .social-opener .divider { color: rgba(255,255,255,0.2); }
+
+  /* ── HERO ── */
+  .hero {
+    background: linear-gradient(135deg, #0D1B1E 0%, #0f2d35 50%, #0a2228 100%);
+    min-height: 100vh;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    padding: 60px 5% 40px;
+    position: relative;
+    overflow: hidden;
+  }
+  .hero::before {
+    content: '';
+    position: absolute;
+    width: 600px; height: 600px;
+    background: radial-gradient(circle, rgba(0,184,162,0.15) 0%, transparent 70%);
+    top: -100px; right: -100px;
+    border-radius: 50%;
+  }
+  .hero::after {
+    content: '';
+    position: absolute;
+    width: 400px; height: 400px;
+    background: radial-gradient(circle, rgba(245,200,0,0.08) 0%, transparent 70%);
+    bottom: -50px; left: 10%;
+    border-radius: 50%;
+  }
+  .hero-copy { position: relative; z-index: 2; }
+  .hero-eyebrow {
+    display: inline-block;
+    background: var(--yellow);
+    color: var(--dark);
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 2.5px;
+    text-transform: uppercase;
+    padding: 6px 14px;
+    border-radius: 3px;
+    margin-bottom: 24px;
+  }
+  .hero h1 {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: clamp(48px, 6vw, 82px);
+    line-height: 0.95;
+    color: var(--white);
+    letter-spacing: 1px;
+    margin-bottom: 12px;
+  }
+  .hero h1 span { color: var(--yellow); }
+  .hero-sub {
+    font-size: clamp(15px, 1.8vw, 18px);
+    color: rgba(255,255,255,0.75);
+    max-width: 460px;
+    margin-bottom: 32px;
+    font-style: italic;
+    font-family: 'Playfair Display', serif;
+  }
+  .hero-checks { list-style: none; margin-bottom: 36px; }
+  .hero-checks li {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: var(--white);
+    font-size: 15px;
+    font-weight: 500;
+    padding: 6px 0;
+  }
+  .hero-checks li::before {
+    content: '✓';
+    background: var(--teal);
+    color: white;
+    width: 22px; height: 22px;
+    border-radius: 50%;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 12px;
+    font-weight: 800;
+    flex-shrink: 0;
+  }
+  .cta-btn {
+    display: inline-block;
+    background: var(--yellow);
+    color: var(--dark);
+    font-size: 17px;
+    font-weight: 800;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    padding: 18px 38px;
+    border-radius: 6px;
+    text-decoration: none;
+    border: none;
+    cursor: pointer;
+    transition: transform 0.2s, box-shadow 0.2s;
+    box-shadow: 0 6px 30px rgba(245,200,0,0.4);
+  }
+  .cta-btn:hover { transform: translateY(-2px); box-shadow: 0 10px 40px rgba(245,200,0,0.55); }
+  .cta-btn.teal {
+    background: var(--teal);
+    color: white;
+    box-shadow: 0 6px 30px rgba(0,184,162,0.4);
+  }
+  .cta-btn.teal:hover { box-shadow: 0 10px 40px rgba(0,184,162,0.55); }
+  .hero-note {
+    margin-top: 14px;
+    color: rgba(255,255,255,0.45);
+    font-size: 12px;
+  }
+  .hero-visual {
+    position: relative; z-index: 2;
+    display: flex; justify-content: center; align-items: center;
+  }
+  .product-img {
+    width: min(380px, 90%);
+    filter: drop-shadow(0 30px 60px rgba(0,0,0,0.6));
+    animation: float 4s ease-in-out infinite;
+  }
+  @keyframes float {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-16px); }
+  }
+  .badge {
+    position: absolute;
+    background: var(--coral);
+    color: white;
+    font-size: 11px;
+    font-weight: 800;
+    padding: 8px 14px;
+    border-radius: 50px;
+    top: 10%; right: 5%;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    animation: pulse 2s ease-in-out infinite;
+    text-align: center;
+    line-height: 1.4;
+  }
+  @keyframes pulse {
+    0%, 100% { transform: scale(1); }
+    50% { transform: scale(1.06); }
+  }
+
+  /* ── TRUST STRIP ── */
+  .trust-strip {
+    background: var(--yellow);
+    padding: 14px 5%;
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    flex-wrap: wrap;
+  }
+  .trust-strip span {
+    font-size: 13px;
+    font-weight: 700;
+    color: var(--dark);
+    letter-spacing: 0.5px;
+    display: flex; align-items: center; gap: 8px;
+  }
+
+  /* ── TESTIMONIALS (now second) ── */
+  .testimonials {
+    background: var(--light);
+    padding: 80px 5%;
+    text-align: center;
+  }
+  .section-label {
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    color: var(--teal);
+    margin-bottom: 16px;
+  }
+  .testimonials h2 {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: clamp(34px, 5vw, 56px);
+    color: var(--dark);
+    line-height: 1;
+    margin-bottom: 10px;
+  }
+  .testimonials .section-label { margin-bottom: 12px; }
+  .testi-sub {
+    color: #5a7880;
+    margin-bottom: 16px;
+    font-size: 15px;
+    font-style: italic;
+    font-family: 'Playfair Display', serif;
+  }
+  .testi-count-bar {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    background: white;
+    border-radius: 50px;
+    padding: 8px 20px;
+    margin-bottom: 44px;
+    box-shadow: 0 2px 14px rgba(0,0,0,0.08);
+  }
+  .testi-count-bar .stars { color: var(--yellow); font-size: 15px; }
+  .testi-count-bar span { font-size: 13px; font-weight: 700; color: var(--dark); }
+  .testi-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 24px;
+    max-width: 1000px;
+    margin: 0 auto 44px;
+  }
+  .testi-card {
+    background: white;
+    border-radius: 16px;
+    padding: 32px 24px 24px;
+    text-align: left;
+    box-shadow: 0 4px 24px rgba(0,0,0,0.07);
+    position: relative;
+    border-top: 4px solid var(--yellow);
+  }
+  .testi-card::before {
+    content: '"';
+    font-family: 'Playfair Display', serif;
+    font-size: 80px;
+    color: var(--yellow);
+    position: absolute;
+    top: -10px; left: 20px;
+    line-height: 1;
+    opacity: 0.5;
+  }
+  .testi-stars { color: var(--yellow); font-size: 14px; margin-bottom: 12px; }
+  .testi-quote {
+    font-size: 14px;
+    color: #4a6068;
+    line-height: 1.7;
+    margin-bottom: 16px;
+    font-style: italic;
+    font-family: 'Playfair Display', serif;
+  }
+  .testi-name { font-size: 13px; font-weight: 700; color: var(--dark); }
+  .testi-role { font-size: 12px; color: var(--teal); }
+
+  /* ── TRANSITION HOOK ── */
+  .hook-bridge {
+    background: var(--dark);
+    padding: 52px 5%;
+    text-align: center;
+    position: relative;
+  }
+  .hook-bridge p {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(18px, 2.5vw, 26px);
+    color: rgba(255,255,255,0.9);
+    max-width: 680px;
+    margin: 0 auto;
+    line-height: 1.65;
+    font-style: italic;
+  }
+  .hook-bridge p strong { color: var(--yellow); font-style: normal; }
+
+  /* ── PROBLEM ── */
+  .problem {
+    background: var(--white);
+    padding: 80px 5%;
+    text-align: center;
+  }
+  .problem h2 {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: clamp(34px, 5vw, 58px);
+    color: var(--dark);
+    line-height: 1;
+    margin-bottom: 20px;
+    letter-spacing: 0.5px;
+  }
+  .problem h2 em { font-style: normal; color: var(--coral); }
+  .problem-lead {
+    font-size: clamp(15px, 2vw, 18px);
+    color: #4a6068;
+    max-width: 640px;
+    margin: 0 auto 50px;
+    font-family: 'Playfair Display', serif;
+    font-style: italic;
+  }
+  .symptom-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+    max-width: 900px;
+    margin: 0 auto 44px;
+  }
+  .symptom-card {
+    background: var(--light);
+    border-radius: 12px;
+    padding: 28px 20px;
+    border-left: 4px solid var(--coral);
+    text-align: left;
+  }
+  .symptom-card .icon { font-size: 28px; margin-bottom: 10px; }
+  .symptom-card h4 { font-size: 15px; font-weight: 700; margin-bottom: 6px; color: var(--dark); }
+  .symptom-card p { font-size: 13px; color: #6a8490; line-height: 1.5; }
+  .problem-close {
+    font-size: 16px;
+    color: var(--dark);
+    font-weight: 700;
+    max-width: 580px;
+    margin: 0 auto;
+    background: #fff8e1;
+    border-left: 4px solid var(--yellow);
+    padding: 18px 24px;
+    border-radius: 0 10px 10px 0;
+    text-align: left;
+    line-height: 1.6;
+  }
+
+  /* ── HOW IT WORKS ── */
+  .how {
+    background: var(--dark);
+    padding: 80px 5%;
+    text-align: center;
+  }
+  .how .section-label { color: var(--yellow); }
+  .how h2 {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: clamp(34px, 5vw, 58px);
+    color: var(--white);
+    line-height: 1;
+    margin-bottom: 16px;
+  }
+  .how-sub {
+    color: rgba(255,255,255,0.6);
+    max-width: 560px;
+    margin: 0 auto 52px;
+    font-size: 15px;
+  }
+  .steps {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 24px;
+    max-width: 960px;
+    margin: 0 auto 52px;
+  }
+  .step {
+    background: rgba(255,255,255,0.05);
+    border: 1px solid rgba(255,255,255,0.1);
+    border-radius: 16px;
+    padding: 36px 24px;
+    position: relative;
+  }
+  .step-num {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 64px;
+    color: var(--yellow);
+    opacity: 0.2;
+    position: absolute;
+    top: 10px; right: 20px;
+    line-height: 1;
+  }
+  .step-icon { font-size: 36px; margin-bottom: 14px; }
+  .step h3 { font-size: 16px; font-weight: 700; color: var(--white); margin-bottom: 8px; }
+  .step p { font-size: 13px; color: rgba(255,255,255,0.55); line-height: 1.6; }
+
+  /* ── BENEFITS ── */
+  .benefits {
+    padding: 80px 5%;
+    background: var(--white);
+  }
+  .benefits-inner {
+    max-width: 1100px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 60px;
+    align-items: center;
+  }
+  .benefits-copy .section-label { text-align: left; }
+  .benefits-copy h2 {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: clamp(34px, 4vw, 54px);
+    color: var(--dark);
+    line-height: 1;
+    margin-bottom: 24px;
+  }
+  .benefit-item {
+    display: flex;
+    gap: 16px;
+    margin-bottom: 24px;
+    align-items: flex-start;
+  }
+  .benefit-icon {
+    width: 46px; height: 46px;
+    background: linear-gradient(135deg, var(--teal), #007a6e);
+    border-radius: 12px;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 20px;
+    flex-shrink: 0;
+  }
+  .benefit-text h4 { font-size: 15px; font-weight: 700; color: var(--dark); margin-bottom: 4px; }
+  .benefit-text p { font-size: 13px; color: #5a7880; line-height: 1.55; }
+  .benefits-visual {
+    position: relative;
+    display: flex;
+    justify-content: center;
+  }
+
+  /* ── MINI TESTIMONIAL PULL QUOTE ── */
+  .pull-quote {
+    background: linear-gradient(135deg, #0f2d35, #0D1B1E);
+    padding: 60px 5%;
+    text-align: center;
+  }
+  .pull-quote blockquote {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(20px, 3vw, 32px);
+    color: white;
+    font-style: italic;
+    max-width: 720px;
+    margin: 0 auto 20px;
+    line-height: 1.55;
+    position: relative;
+  }
+  .pull-quote blockquote::before {
+    content: '\201C';
+    font-size: 80px;
+    color: var(--yellow);
+    position: absolute;
+    top: -20px; left: -10px;
+    opacity: 0.4;
+    line-height: 1;
+  }
+  .pull-quote cite {
+    display: block;
+    color: var(--teal);
+    font-size: 14px;
+    font-weight: 700;
+    font-style: normal;
+    letter-spacing: 1px;
+  }
+
+  /* ── WHO IS THIS FOR ── */
+  .who-for {
+    padding: 80px 5%;
+    background: var(--light);
+    text-align: center;
+  }
+  .who-for h2 {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: clamp(34px, 5vw, 54px);
+    color: var(--dark);
+    line-height: 1;
+    margin-bottom: 12px;
+  }
+  .who-sub {
+    color: #5a7880;
+    font-size: 15px;
+    max-width: 540px;
+    margin: 0 auto 44px;
+  }
+  .who-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+    gap: 16px;
+    max-width: 900px;
+    margin: 0 auto 44px;
+  }
+  .who-card {
+    background: white;
+    border-radius: 14px;
+    padding: 28px 16px;
+    text-align: center;
+    box-shadow: 0 2px 14px rgba(0,0,0,0.06);
+    transition: transform 0.2s;
+  }
+  .who-card:hover { transform: translateY(-4px); }
+  .who-card .wicon { font-size: 34px; margin-bottom: 10px; }
+  .who-card h4 { font-size: 14px; font-weight: 700; color: var(--dark); margin-bottom: 4px; }
+  .who-card p { font-size: 12px; color: #6a8490; }
+
+  /* ── CTA SECTION ── */
+  .cta-section {
+    background: linear-gradient(135deg, #00B8A2 0%, #007a6e 100%);
+    padding: 80px 5%;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+  }
+  .cta-section::before {
+    content: '⚡';
+    font-size: 300px;
+    position: absolute;
+    top: -60px; right: -40px;
+    opacity: 0.05;
+  }
+  .cta-section h2 {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: clamp(40px, 6vw, 72px);
+    color: white;
+    line-height: 1;
+    margin-bottom: 16px;
+  }
+  .cta-section > p {
+    color: rgba(255,255,255,0.85);
+    font-size: clamp(15px, 2vw, 18px);
+    max-width: 520px;
+    margin: 0 auto 36px;
+    font-family: 'Playfair Display', serif;
+    font-style: italic;
+  }
+  .wa-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    background: #25D366;
+    color: white;
+    font-size: 18px;
+    font-weight: 800;
+    padding: 20px 44px;
+    border-radius: 8px;
+    text-decoration: none;
+    transition: transform 0.2s, box-shadow 0.2s;
+    box-shadow: 0 8px 32px rgba(0,0,0,0.2);
+    letter-spacing: 0.5px;
+  }
+  .wa-btn:hover { transform: translateY(-3px); box-shadow: 0 14px 44px rgba(0,0,0,0.3); }
+  .wa-icon {
+    width: 28px; height: 28px;
+    background: white;
+    border-radius: 50%;
+    display: flex; align-items: center; justify-content: center;
+    color: #25D366;
+    font-size: 16px;
+    font-weight: 900;
+    flex-shrink: 0;
+  }
+  .cta-urgency {
+    margin-top: 18px;
+    color: rgba(255,255,255,0.7);
+    font-size: 13px;
+  }
+
+  /* ── FAQ ── */
+  .faq {
+    padding: 80px 5%;
+    max-width: 760px;
+    margin: 0 auto;
+  }
+  .faq .section-label { text-align: center; }
+  .faq h2 {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: clamp(34px, 5vw, 52px);
+    color: var(--dark);
+    text-align: center;
+    margin-bottom: 40px;
+    line-height: 1;
+  }
+  .faq-item { border-bottom: 1px solid #e0ecee; padding: 20px 0; }
+  .faq-q {
+    font-size: 15px;
+    font-weight: 700;
+    color: var(--dark);
+    cursor: pointer;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+  }
+  .faq-q span { color: var(--teal); font-size: 20px; transition: transform 0.3s; }
+  .faq-q.open span { transform: rotate(45deg); }
+  .faq-a {
+    font-size: 14px;
+    color: #5a7880;
+    line-height: 1.7;
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.35s ease, padding 0.3s;
+  }
+  .faq-a.open { max-height: 300px; padding-top: 12px; }
+
+  /* ── FINAL TESTI BEFORE FOOTER ── */
+  .final-proof {
+    background: #fff8e1;
+    padding: 52px 5%;
+    text-align: center;
+    border-top: 3px solid var(--yellow);
+  }
+  .final-proof p {
+    font-family: 'Playfair Display', serif;
+    font-style: italic;
+    font-size: clamp(15px, 2vw, 19px);
+    color: var(--dark);
+    max-width: 640px;
+    margin: 0 auto 16px;
+    line-height: 1.65;
+  }
+  .final-proof cite {
+    font-size: 13px;
+    font-weight: 700;
+    color: var(--teal);
+    font-style: normal;
+  }
+
+  /* ── FOOTER ── */
+  footer {
+    background: var(--dark);
+    padding: 36px 5%;
+    text-align: center;
+    color: rgba(255,255,255,0.4);
+    font-size: 13px;
+  }
+  footer strong { color: var(--yellow); }
+
+  /* ── STICKY BAR ── */
+  .sticky-bar {
+    position: fixed;
+    bottom: 0; left: 0; right: 0;
+    background: var(--dark);
+    padding: 14px 5%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    z-index: 999;
+    box-shadow: 0 -4px 30px rgba(0,0,0,0.3);
+    gap: 14px;
+  }
+  .sticky-bar p { color: rgba(255,255,255,0.8); font-size: 14px; font-weight: 600; }
+  .sticky-bar p strong { color: var(--yellow); }
+
+  /* ── RESPONSIVE ── */
+  @media (max-width: 768px) {
+    .hero {
+      grid-template-columns: 1fr;
+      text-align: center;
+      padding-top: 80px;
+      padding-bottom: 60px;
+      gap: 40px;
+    }
+    .hero-checks li { justify-content: center; }
+    .hero-sub { margin: 0 auto 28px; }
+    .benefits-inner { grid-template-columns: 1fr; }
+    .benefits-visual { order: -1; }
+    .benefits-copy .section-label { text-align: center; }
+    .benefits-copy h2 { text-align: center; }
+    .benefit-item { flex-direction: column; align-items: center; text-align: center; }
+    .trust-strip { gap: 20px; }
+    .sticky-bar { flex-direction: column; text-align: center; padding: 12px 5%; }
+    .social-opener { gap: 10px; }
+    .pull-quote blockquote::before { display: none; }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .product-img { animation: none; }
+    .badge { animation: none; }
+  }
+</style>
+</head>
+<body>
+
+<!-- ═══════ MICRO SOCIAL PROOF TOP BAR ═══════ -->
+<div class="social-opener">
+  <span class="stars">★★★★★</span>
+  <span>Rated 4.9/5 by 1,200+ Nigerians</span>
+  <span class="divider">|</span>
+  <span>🔥 Orders placed today will be shipped within 24hrs</span>
+  <span class="divider">|</span>
+  <span>📦 Nationwide Delivery</span>
+</div>
+
+<!-- ═══════ HERO ═══════ -->
+<section class="hero">
+  <div class="hero-copy">
+    <span class="hero-eyebrow">🧠 MWC Health &amp; Wealth Connected</span>
+    <h1>YOUR BRAIN<br>DESERVES<br><span>MORE.</span></h1>
+    <p class="hero-sub">One patch a day. All-day focus, clarity, and energy — without the crash.</p>
+    <ul class="hero-checks">
+      <li>Laser-sharp focus from morning to night</li>
+      <li>Sustained natural energy — no jitters</li>
+      <li>Mental clarity for peak performance</li>
+      <li>Works through your skin — no pills needed</li>
+    </ul>
+    <a href="https://wa.me/2348033536933?text=Hi%2C%20I%20want%20to%20order%20the%20Brain%20Power%20Patch" class="cta-btn">
+      ORDER ON WHATSAPP NOW →
+    </a>
+    <p class="hero-note">📦 Fast delivery across Nigeria &nbsp;|&nbsp; Limited stock available</p>
+  </div>
+
+  <div class="hero-visual">
+    <span class="badge">🔥 Selling<br>Fast!</span>
+    <svg viewBox="0 0 280 360" xmlns="http://www.w3.org/2000/svg" class="product-img">
+      <defs>
+        <linearGradient id="bagMain" x1="0%" y1="0%" x2="100%" y2="100%">
+          <stop offset="0%" style="stop-color:#F5C800"/>
+          <stop offset="60%" style="stop-color:#e6b800"/>
+          <stop offset="100%" style="stop-color:#d4a800"/>
+        </linearGradient>
+        <linearGradient id="topGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+          <stop offset="0%" style="stop-color:#f0f0f0"/>
+          <stop offset="50%" style="stop-color:#ffffff"/>
+          <stop offset="100%" style="stop-color:#e0e0e0"/>
+        </linearGradient>
+        <filter id="shadow">
+          <feDropShadow dx="0" dy="8" stdDeviation="12" flood-opacity="0.3"/>
+        </filter>
+      </defs>
+      <g filter="url(#shadow)">
+        <rect x="30" y="310" width="220" height="30" rx="8" fill="#00B8A2"/>
+        <rect x="30" y="150" width="220" height="165" rx="4" fill="url(#bagMain)"/>
+        <rect x="30" y="150" width="220" height="60" rx="4" fill="#E05A6A"/>
+        <rect x="30" y="40" width="220" height="130" rx="8" fill="url(#topGrad)"/>
+        <rect x="30" y="38" width="220" height="10" rx="4" fill="#d0d0d0"/>
+        <circle cx="80" cy="43" r="4" fill="#b0b0b0"/>
+        <circle cx="100" cy="43" r="4" fill="#b0b0b0"/>
+        <circle cx="120" cy="43" r="4" fill="#b0b0b0"/>
+        <circle cx="140" cy="43" r="4" fill="#b0b0b0"/>
+        <circle cx="160" cy="43" r="4" fill="#b0b0b0"/>
+        <circle cx="180" cy="43" r="4" fill="#b0b0b0"/>
+        <circle cx="200" cy="43" r="4" fill="#b0b0b0"/>
+        <polygon points="30,50 40,60 30,70" fill="#c0c0c0"/>
+        <polygon points="250,50 240,60 250,70" fill="#c0c0c0"/>
+      </g>
+      <circle cx="140" cy="90" r="28" fill="rgba(0,184,162,0.12)" stroke="rgba(0,184,162,0.3)" stroke-width="1"/>
+      <text x="140" y="86" text-anchor="middle" font-family="Arial" font-size="22" fill="#00B8A2">🌈</text>
+      <text x="140" y="106" text-anchor="middle" font-family="Arial Black, sans-serif" font-size="16" font-weight="900" fill="#0D1B1E">MWC</text>
+      <text x="140" y="176" text-anchor="middle" font-family="Arial Black, sans-serif" font-size="16" font-weight="900" fill="white" letter-spacing="1">THE BRAIN</text>
+      <text x="140" y="197" text-anchor="middle" font-family="Arial Black, sans-serif" font-size="16" font-weight="900" fill="white" letter-spacing="1">POWER PATCH</text>
+      <text x="140" y="272" text-anchor="middle" font-size="52">🧠</text>
+      <text x="140" y="305" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" fill="rgba(0,0,0,0.5)" font-weight="600">15 PATCHES</text>
+      <ellipse cx="95" cy="100" rx="18" ry="40" fill="rgba(255,255,255,0.12)" transform="rotate(-20, 95, 100)"/>
+    </svg>
+  </div>
+</section>
+
+<!-- ═══════ TRUST STRIP ═══════ -->
+<div class="trust-strip">
+  <span>🌿 100% Natural Ingredients</span>
+  <span>⚡ Fast-Absorbing Patch</span>
+  <span>🚚 Nationwide Delivery</span>
+  <span>💯 Satisfaction Guaranteed</span>
+</div>
+
+<!-- ═══════ TESTIMONIALS — NOW SECOND ═══════ -->
+<section class="testimonials">
+  <p class="section-label">Real People. Real Results.</p>
+  <h2>SEE WHAT NIGERIANS ARE SAYING</h2>
+  <p class="testi-sub">Don't take our word for it — hear from people just like you.</p>
+  <div class="testi-count-bar">
+    <span class="stars">★★★★★</span>
+    <span>4.9 out of 5 · Over 1,200 verified reviews</span>
+  </div>
+  <div class="testi-grid">
+    <div class="testi-card">
+      <div class="testi-stars">★★★★★</div>
+      <p class="testi-quote">I was surviving on 3 cups of coffee a day and still felt like my brain was asleep. Within 4 days of the Brain Power Patch, my boss actually asked what changed. I stopped dragging through afternoons. I'm delivering on time. This thing is real.</p>
+      <div class="testi-name">Chukwuemeka A.</div>
+      <div class="testi-role">Software Engineer, Lagos</div>
+    </div>
+    <div class="testi-card">
+      <div class="testi-stars">★★★★★</div>
+      <p class="testi-quote">Final year exams, long nights, huge syllabus — I was mentally exhausted. A friend told me about this patch and honestly I almost didn't try it. But after day 3, I could study for 5 hours straight without losing focus. I wish I found this earlier.</p>
+      <div class="testi-name">Fatima B.</div>
+      <div class="testi-role">Medical Student, Abuja</div>
+    </div>
+    <div class="testi-card">
+      <div class="testi-stars">★★★★★</div>
+      <p class="testi-quote">Running a business and raising kids means my brain never gets to rest. I used to feel guilty because I couldn't give 100% to anything. The Brain Power Patch changed that. I'm clearer, calmer, and way more present. I've been ordering every month since.</p>
+      <div class="testi-name">Ngozi O.</div>
+      <div class="testi-role">Entrepreneur & Mother, Port Harcourt</div>
+    </div>
+  </div>
+  <a href="https://wa.me/2348033536933?text=Hi%2C%20I%20want%20to%20order%20the%20Brain%20Power%20Patch" class="cta-btn teal">
+    I WANT THIS FOR MYSELF →
+  </a>
+</section>
+
+<!-- ═══════ BRIDGE HOOK ═══════ -->
+<div class="hook-bridge">
+  <p>You just read what's possible. Now ask yourself honestly — <strong>how long have you been settling for less than your brain can do?</strong></p>
+</div>
+
+<!-- ═══════ PROBLEM ═══════ -->
+<section class="problem">
+  <p class="section-label">Sound Familiar?</p>
+  <h2>Your Brain Is <em>Silently</em> Holding You Back</h2>
+  <p class="problem-lead">Every day, millions of hardworking Nigerians are operating at 30% of their mental capacity — not because they're lazy, but because their brain is running on empty.</p>
+  <div class="symptom-grid">
+    <div class="symptom-card">
+      <div class="icon">😴</div>
+      <h4>Mental Fog by 11am</h4>
+      <p>You started strong but by mid-morning, staring at your screen feels like trying to read through fog.</p>
+    </div>
+    <div class="symptom-card">
+      <div class="icon">😤</div>
+      <h4>Can't Stay Focused</h4>
+      <p>Your mind wanders. One task takes three hours. The to-do list grows. The frustration builds.</p>
+    </div>
+    <div class="symptom-card">
+      <div class="icon">☕</div>
+      <h4>Addicted to Coffee</h4>
+      <p>Three cups just to feel normal — and the crash after is worse than before you drank it.</p>
+    </div>
+    <div class="symptom-card">
+      <div class="icon">📉</div>
+      <h4>Underperforming Daily</h4>
+      <p>You know you're capable of more. But your brain won't cooperate with your ambition.</p>
+    </div>
+  </div>
+  <p class="problem-close">💡 <strong>None of this is your fault.</strong> Your brain is a high-performance organ — but like any engine, it needs the right fuel. The Brain Power Patch gives it exactly that.</p>
+</section>
+
+<!-- ═══════ HOW IT WORKS ═══════ -->
+<section class="how">
+  <p class="section-label">The Science</p>
+  <h2>HOW THE BRAIN POWER PATCH WORKS</h2>
+  <p class="how-sub">No pills. No powders. No bitter drinks. Just peel, stick, and watch your mind come alive.</p>
+  <div class="steps">
+    <div class="step">
+      <span class="step-num">1</span>
+      <div class="step-icon">🩹</div>
+      <h3>Peel & Apply</h3>
+      <p>Stick one patch to clean, dry skin — your arm, shoulder, or wrist. Done in 3 seconds. No routine changes needed.</p>
+    </div>
+    <div class="step">
+      <span class="step-num">2</span>
+      <div class="step-icon">🔬</div>
+      <h3>Transdermal Delivery</h3>
+      <p>Active brain-boosting nutrients absorb directly through your skin into your bloodstream — bypassing digestion for faster, stronger effect.</p>
+    </div>
+    <div class="step">
+      <span class="step-num">3</span>
+      <div class="step-icon">⚡</div>
+      <h3>All-Day Peak Performance</h3>
+      <p>Steady, sustained mental energy from morning to evening. No spikes. No crashes. Just you, operating at your best.</p>
+    </div>
+  </div>
+  <a href="https://wa.me/2348033536933?text=Hi%2C%20I%20want%20to%20know%20more%20about%20the%20Brain%20Power%20Patch" class="cta-btn">GET YOURS ON WHATSAPP →</a>
+</section>
+
+<!-- ═══════ BENEFITS ═══════ -->
+<section class="benefits">
+  <div class="benefits-inner">
+    <div class="benefits-copy">
+      <p class="section-label">What You'll Experience</p>
+      <h2>WHEN YOUR BRAIN RUNS AT 100%</h2>
+
+      <div class="benefit-item">
+        <div class="benefit-icon">🎯</div>
+        <div class="benefit-text">
+          <h4>Razor-Sharp Focus</h4>
+          <p>Distractions fade. Deep work becomes effortless. You stop losing hours and start making them count.</p>
+        </div>
+      </div>
+
+      <div class="benefit-item">
+        <div class="benefit-icon">💡</div>
+        <div class="benefit-text">
+          <h4>Amplified Creativity & Problem-Solving</h4>
+          <p>Ideas flow. Connections form faster. The solution you've been searching for suddenly becomes obvious.</p>
+        </div>
+      </div>
+
+      <div class="benefit-item">
+        <div class="benefit-icon">⚡</div>
+        <div class="benefit-text">
+          <h4>Natural Energy That Lasts All Day</h4>
+          <p>No jitters. No caffeine spikes. No 3pm collapse. Clean, steady energy from the moment you apply it.</p>
+        </div>
+      </div>
+
+      <div class="benefit-item">
+        <div class="benefit-icon">😌</div>
+        <div class="benefit-text">
+          <h4>Mental Clarity & Emotional Balance</h4>
+          <p>Think faster, stay calmer under pressure, and end each day feeling accomplished — not drained and behind.</p>
+        </div>
+      </div>
+
+      <a href="https://wa.me/2348033536933?text=Hi%2C%20I%20want%20to%20order%20the%20Brain%20Power%20Patch" class="cta-btn" style="margin-top:8px;">
+        ORDER NOW — WHILE STOCK LASTS
+      </a>
+    </div>
+    <div class="benefits-visual">
+      <svg viewBox="0 0 400 420" xmlns="http://www.w3.org/2000/svg" style="max-width:380px; width:100%;">
+        <defs>
+          <radialGradient id="bgCircle" cx="50%" cy="50%" r="50%">
+            <stop offset="0%" style="stop-color:#e8faf8"/>
+            <stop offset="100%" style="stop-color:#f0f7f6"/>
+          </radialGradient>
+        </defs>
+        <circle cx="200" cy="210" r="190" fill="url(#bgCircle)"/>
+        <g stroke="#00B8A2" stroke-width="1.5" opacity="0.3">
+          <line x1="200" y1="210" x2="80" y2="80"/>
+          <line x1="200" y1="210" x2="320" y2="80"/>
+          <line x1="200" y1="210" x2="60" y2="220"/>
+          <line x1="200" y1="210" x2="340" y2="220"/>
+          <line x1="200" y1="210" x2="120" y2="340"/>
+          <line x1="200" y1="210" x2="280" y2="340"/>
+        </g>
+        <g fill="#00B8A2" opacity="0.5">
+          <circle cx="80" cy="80" r="6"/>
+          <circle cx="320" cy="80" r="6"/>
+          <circle cx="60" cy="220" r="6"/>
+          <circle cx="340" cy="220" r="6"/>
+          <circle cx="120" cy="340" r="6"/>
+          <circle cx="280" cy="340" r="6"/>
+        </g>
+        <text x="200" y="240" text-anchor="middle" font-size="120">🧠</text>
+        <circle cx="200" cy="210" r="80" fill="none" stroke="#F5C800" stroke-width="3" stroke-dasharray="8,6" opacity="0.5"/>
+        <text x="60" y="72" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" font-weight="700" fill="#0D1B1E">FOCUS</text>
+        <text x="340" y="72" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" font-weight="700" fill="#0D1B1E">ENERGY</text>
+        <text x="32" y="224" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" font-weight="700" fill="#0D1B1E">CLARITY</text>
+        <text x="365" y="224" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" font-weight="700" fill="#0D1B1E">MEMORY</text>
+        <text x="110" y="360" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" font-weight="700" fill="#0D1B1E">MOOD</text>
+        <text x="290" y="360" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" font-weight="700" fill="#0D1B1E">SPEED</text>
+      </svg>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════ PULL QUOTE — MID-PAGE SOCIAL PROOF ═══════ -->
+<div class="pull-quote">
+  <blockquote>
+    "I stopped making excuses for poor performance the day I started using this patch. Within a week, my mind was working like it used to before stress took over."
+  </blockquote>
+  <cite>— ADAEZE N., ACCOUNTANT, ENUGU &nbsp;·&nbsp; ★★★★★</cite>
+</div>
+
+<!-- ═══════ WHO IS THIS FOR ═══════ -->
+<section class="who-for">
+  <p class="section-label">Is This For You?</p>
+  <h2>THE BRAIN POWER PATCH WAS MADE FOR PEOPLE LIKE YOU</h2>
+  <p class="who-sub">Whether you're grinding at work, studying, running a business, or just want to show up as your best self — this is for you.</p>
+  <div class="who-grid">
+    <div class="who-card">
+      <div class="wicon">💼</div>
+      <h4>Professionals</h4>
+      <p>Meetings, deadlines, reports — stay sharp all day without burning out</p>
+    </div>
+    <div class="who-card">
+      <div class="wicon">📚</div>
+      <h4>Students</h4>
+      <p>Long study hours, exams, retention — unlock your full academic potential</p>
+    </div>
+    <div class="who-card">
+      <div class="wicon">🏢</div>
+      <h4>Entrepreneurs</h4>
+      <p>You need clear thinking to make good decisions. Fog is not an option.</p>
+    </div>
+    <div class="who-card">
+      <div class="wicon">👩‍👧</div>
+      <h4>Busy Parents</h4>
+      <p>Give 100% at work and still have energy left for the people you love</p>
+    </div>
+    <div class="who-card">
+      <div class="wicon">🎯</div>
+      <h4>High Achievers</h4>
+      <p>You're already good. This takes you from good to exceptional.</p>
+    </div>
+  </div>
+  <a href="https://wa.me/2348033536933?text=Hi%2C%20I%20want%20to%20order%20the%20Brain%20Power%20Patch" class="cta-btn">
+    YES, THIS IS FOR ME →
+  </a>
+</section>
+
+<!-- ═══════ MAIN CTA ═══════ -->
+<section class="cta-section">
+  <h2>YOUR BEST THINKING<br>STARTS TODAY.</h2>
+  <p>Stop running on empty. Stop letting your brain rob you of the success you've worked for. One message is all it takes.</p>
+  <a href="https://wa.me/2348033536933?text=Hi%2C%20I%20want%20to%20order%20the%20MWC%20Brain%20Power%20Patch" class="wa-btn">
+    <span class="wa-icon">💬</span>
+    ORDER ON WHATSAPP NOW
+  </a>
+  <p class="cta-urgency">📲 08033536933 &nbsp;•&nbsp; We reply within minutes &nbsp;•&nbsp; Stock is limited — don't miss out</p>
+</section>
+
+<!-- ═══════ FAQ ═══════ -->
+<section class="faq">
+  <p class="section-label">Still Have Questions?</p>
+  <h2>WE'VE GOT ANSWERS</h2>
+
+  <div class="faq-item">
+    <div class="faq-q" onclick="toggleFaq(this)">How quickly will I feel a difference? <span>+</span></div>
+    <div class="faq-a">Most people notice a shift within 30–60 minutes of their first patch. Consistent daily use over 1–2 weeks delivers the most powerful and lasting results. Many customers report feeling clearer within the first 3 days.</div>
+  </div>
+
+  <div class="faq-item">
+    <div class="faq-q" onclick="toggleFaq(this)">Is the Brain Power Patch safe to use? <span>+</span></div>
+    <div class="faq-a">Yes. The patch uses 100% natural ingredients delivered transdermally — no harsh stimulants, no jitters, no crash. If you have a skin condition or are on prescription medication, consult your doctor before use.</div>
+  </div>
+
+  <div class="faq-item">
+    <div class="faq-q" onclick="toggleFaq(this)">How many patches are in one pack? <span>+</span></div>
+    <div class="faq-a">Each pack contains 15 patches — that's a 15-day supply at one patch per day. Most customers order 2 packs at a time to stay consistent and save on delivery.</div>
+  </div>
+
+  <div class="faq-item">
+    <div class="faq-q" onclick="toggleFaq(this)">Where exactly do I put the patch? <span>+</span></div>
+    <div class="faq-a">Apply to clean, dry skin on your inner wrist, upper arm, or shoulder. Avoid areas with cuts or irritation. The patch is discreet and stays in place all day — wear it under your clothing comfortably.</div>
+  </div>
+
+  <div class="faq-item">
+    <div class="faq-q" onclick="toggleFaq(this)">Do you deliver to my state? <span>+</span></div>
+    <div class="faq-a">Yes — we deliver to all 36 states and FCT Abuja. Just message us on WhatsApp, tell us your location, and we'll confirm delivery details and get your order moving fast.</div>
+  </div>
+
+  <div class="faq-item">
+    <div class="faq-q" onclick="toggleFaq(this)">How do I place an order right now? <span>+</span></div>
+    <div class="faq-a">Simple. Click any "Order on WhatsApp" button on this page, or save 08033536933 and send us a message. Tell us your name, state, and how many packs you want — our team will take it from there.</div>
+  </div>
+
+  <div style="text-align:center; margin-top:44px;">
+    <a href="https://wa.me/2348033536933?text=Hi%2C%20I%20want%20to%20order%20the%20Brain%20Power%20Patch" class="cta-btn teal">
+      ORDER VIA WHATSAPP — 08033536933 →
+    </a>
+  </div>
+</section>
+
+<!-- ═══════ FINAL PROOF BEFORE FOOTER ═══════ -->
+<div class="final-proof">
+  <p>"I didn't think a patch could do what pills and supplements failed to do. But here I am, three months later, still ordering. My team notices the difference. My family notices the difference. I notice the difference."</p>
+  <cite>— EMEKA T., SENIOR MANAGER, ABUJA &nbsp;·&nbsp; ★★★★★ VERIFIED BUYER</cite>
+</div>
+
+<!-- ═══════ FOOTER ═══════ -->
+<footer>
+  <p><strong>MWC — Health &amp; Wealth Connected</strong></p>
+  <p style="margin-top:8px;">📲 WhatsApp: 08033536933 &nbsp;|&nbsp; Delivering across Nigeria</p>
+  <p style="margin-top:8px; font-size:11px;">These statements have not been evaluated by NAFDAC. This product is not intended to diagnose, treat, cure, or prevent any disease. Results may vary.</p>
+</footer>
+
+<!-- ═══════ STICKY BAR ═══════ -->
+<div class="sticky-bar">
+  <p>🧠 <strong>Brain Power Patch</strong> — Limited stock. Order before it runs out!</p>
+  <a href="https://wa.me/2348033536933?text=Hi%2C%20I%20want%20to%20order%20the%20Brain%20Power%20Patch" class="cta-btn" style="white-space:nowrap; font-size:14px; padding:13px 24px;">
+    ORDER ON WHATSAPP
+  </a>
+</div>
+
+<div style="height:70px;"></div>
+
+<script>
+  function toggleFaq(el) {
+    const answer = el.nextElementSibling;
+    const isOpen = answer.classList.contains('open');
+    document.querySelectorAll('.faq-a').forEach(a => a.classList.remove('open'));
+    document.querySelectorAll('.faq-q').forEach(q => q.classList.remove('open'));
+    if (!isOpen) {
+      answer.classList.add('open');
+      el.classList.add('open');
+    }
+  }
+
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(e => {
+      if (e.isIntersecting) {
+        e.target.style.opacity = '1';
+        e.target.style.transform = 'translateY(0)';
+      }
+    });
+  }, { threshold: 0.12 });
+
+  document.querySelectorAll('.symptom-card, .step, .testi-card, .benefit-item, .who-card').forEach(el => {
+    el.style.opacity = '0';
+    el.style.transform = 'translateY(24px)';
+    el.style.transition = 'opacity 0.5s ease, transform 0.5s ease';
+    observer.observe(el);
+  });
+</script>
+</body>
+</html>
